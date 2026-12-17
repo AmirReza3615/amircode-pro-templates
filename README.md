@@ -1,51 +1,55 @@
-# AmirCode — Pro Web Templates
+# AmirCode — Free HTML, CSS & JavaScript Website Templates
 
-**Clean, responsive website templates you can customize and launch.** Built by AmirCode for students, creators, freelancers, and small businesses who want a polished web presence without a heavy framework.
+**Modern, responsive website templates built with plain HTML, CSS, and JavaScript.** AmirCode shares practical starter designs for students, creators, freelancers, and small businesses.
 
-> Start with **Northstar**, a modern creative-studio landing page made with HTML, CSS, and vanilla JavaScript.
+[⭐ Star this repository](https://github.com/AmirReza3615/amircode-pro-templates) · [Browse all files](https://github.com/AmirReza3615/amircode-pro-templates/tree/main) · [Report a bug or suggest a template](https://github.com/AmirReza3615/amircode-pro-templates/issues)
 
-[⭐ Star this repository](https://github.com/AmirReza3615/amircode-pro-templates) · [Browse the source](https://github.com/AmirReza3615/amircode-pro-templates/tree/main) · [Report an issue](https://github.com/AmirReza3615/amircode-pro-templates/issues)
+> **Featured template: Northstar** — a clean, responsive landing page for creative studios, portfolios, and digital agencies.
 
-## First template: Northstar
+## Why explore this repository?
 
-Northstar is a stylish landing page concept for creative studios, portfolios, and digital agencies.
+- Responsive layouts for desktop, tablet, and mobile
+- Lightweight, beginner-friendly code
+- No framework, build step, or paid dependency required
+- Practical HTML, CSS, and vanilla JavaScript examples
+- New templates and improvements added over time
 
-![Northstar template preview](https://placehold.co/1200x650/eeeee7/242620?text=Northstar+Website+Template)
+## Northstar — first template
 
-### Highlights
+Northstar is a modern creative-studio landing page concept. It includes a mobile navigation menu, smooth section links, and a theme switcher that remembers the visitor's preference.
+
+### Features
 
 - Responsive layout for desktop, tablet, and mobile
-- Light and dark themes, with the preference saved in local storage
+- Light and dark themes saved in local storage
 - Mobile navigation menu
 - Smooth anchor navigation and subtle entrance animation
 - Accessible labels and reduced-motion support
-- Plain HTML, CSS, and JavaScript — no framework, build tools, or paid dependencies
+- Plain HTML, CSS, and JavaScript
 
-## Try it in 3 steps
+## Run it locally
 
-1. **Download or clone** this repository.
+1. Open the repository and choose **Code → Download ZIP**, or clone it:
+   `git clone https://github.com/AmirReza3615/amircode-pro-templates.git`
 2. Open `index.html` in a modern browser.
-3. Replace the sample text, colors, and contact email with your own details.
+3. Edit the text in `index.html`, the CSS variables in `styles.css`, and interactions in `script.js`.
 
-## Live website with GitHub Pages
-
-You can publish the template for free with GitHub Pages:
+## Publish with GitHub Pages
 
 1. Open this repository's **Settings**.
 2. Select **Pages** in the sidebar.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Select **main** and **/(root)**, then save.
-5. Wait for GitHub to publish the site and show its public URL.
+5. When GitHub Pages finishes publishing, use the URL shown in Settings → Pages.
 
 ## Customize Northstar
 
 - **Brand and content:** edit `index.html`.
 - **Colors and layout:** edit the CSS variables at the top of `styles.css`.
 - **Interactions:** edit `script.js`.
-- Replace `hello@example.com` with your own email address.
-- Replace the sample project names and visuals with your own work.
+- Replace the sample contact email, project names, and visuals with your own details.
 
-## Project structure
+## Project files
 
 ```
 amircode-pro-templates/
@@ -56,9 +60,18 @@ amircode-pro-templates/
 └── LICENSE
 ```
 
-## Help this project grow
+## Help AmirCode grow
 
-If this template is useful, please **star the repository**, share the link with a friend, or open an issue with an idea for the next template. Stars and constructive feedback help more people discover the project.
+If this project is useful, please:
+1. **Star** the repository so others can discover it.
+2. Share this page with a friend who is learning web development.
+3. Open an issue to request the next template or suggest an improvement.
+
+Stars are optional; useful feedback and real users matter most.
+
+## Search topics
+
+This repository is relevant to: HTML website template, CSS website design, JavaScript landing page, responsive web design, portfolio template, agency website, beginner frontend project, and vanilla JavaScript.
 
 ## License
 
@@ -66,4 +79,4 @@ Released under the MIT License. See [LICENSE](LICENSE).
 
 ---
 
-**Made with care by AmirCode.** More practical, customizable web templates are on the way.
+**Made with care by AmirCode.**
