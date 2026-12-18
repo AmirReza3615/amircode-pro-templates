@@ -73,6 +73,30 @@ Stars are optional; useful feedback and real users matter most.
 
 This repository is relevant to: HTML website template, CSS website design, JavaScript landing page, responsive web design, portfolio template, agency website, beginner frontend project, and vanilla JavaScript.
 
+## More free templates and tools
+
+### Nova Portfolio — personal portfolio
+A responsive personal portfolio starter with project cards and contact links.
+- **Preview/source:** [Open Nova Portfolio](nova-portfolio/)
+
+### TaskFlow — browser task manager
+A lightweight task list with completion filters and browser-local saving.
+- **Preview/source:** [Open TaskFlow](taskflow/)
+
+### Focus Timer — Pomodoro timer
+A responsive focus timer with focus, short-break, and long-break presets.
+- **Preview/source:** [Open Focus Timer](focus-timer/)
+
+### QuizBox — general knowledge quiz
+A five-question interactive quiz with instant scoring and replay.
+- **Preview/source:** [Open QuizBox](quizbox/)
+
+### Color Studio — palette generator
+Generate five-color palettes and copy HEX values for design projects.
+- **Preview/source:** [Open Color Studio](color-studio/)
+
+All projects are plain HTML, CSS, and JavaScript. Open each folder's `index.html` in a modern browser. Replace sample content and contact details before using a template publicly.
+
 ## License
 
 Released under the MIT License. See [LICENSE](LICENSE).
