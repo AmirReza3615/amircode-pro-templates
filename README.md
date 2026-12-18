@@ -116,3 +116,23 @@ A warm, responsive café and bakery website with an interactive menu filter, mob
 - **Best for:** cafés, bakeries, brunch spots, and small hospitality businesses.
 
 The menu, prices, address, hours, and contact details are sample content and should be replaced before publishing.
+
+
+## New templates — December 2026
+
+Ten new responsive, customizable projects have been added. Each folder contains a standalone `index.html` that can be opened directly in a browser.
+
+| Project | What it is |
+|---|---|
+| [LinkNest](link-in-bio/) | Creator link-in-bio page |
+| [LaunchKit](launch-page/) | Product launch landing page |
+| [Saffron Menu](restaurant-menu/) | Restaurant menu with category filters |
+| [PocketLedger](expense-tracker/) | Expense tracker with browser-local saving |
+| [FlowBoard](kanban-board/) | Kanban task board with browser-local saving |
+| [Tier Pricing](pricing-cards/) | Three-tier pricing section |
+| [Pulse Dashboard](dashboard-ui/) | Analytics dashboard UI concept |
+| [Gather Invite](event-invitation/) | Event invitation with RSVP interaction |
+| [Soon](coming-soon/) | Coming-soon signup page concept |
+| [DevDocs](developer-docs/) | Developer documentation layout |
+
+All ten are public in this repository. Demo values and sample copy should be replaced before production use. The signup and RSVP examples demonstrate front-end interactions; connect a real backend or form service to collect submissions.
