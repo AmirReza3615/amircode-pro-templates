@@ -1,4 +1,51 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Nova — a responsive personal portfolio starter."><title>Nova — Personal Portfolio</title><style>
-:root{color-scheme:dark;--bg:#0b1020;--panel:#141d35;--text:#f5f7ff;--muted:#aab4ce;--accent:#9cf2d0}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#23345b,transparent 35%),var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}header,main,footer{width:min(1050px,90%);margin:auto}header{display:flex;justify-content:space-between;align-items:center;padding:25px 0}a{color:var(--accent);text-decoration:none}.hero{padding:90px 0 70px}.tag{color:var(--accent);letter-spacing:.15em;text-transform:uppercase;font-size:.8rem}h1{font-size:clamp(3rem,9vw,6rem);line-height:1;margin:.2em 0}h2{font-size:2rem}.lead{max-width:620px;color:var(--muted);font-size:1.2rem}.button{display:inline-block;background:var(--accent);color:#092018;padding:12px 20px;border-radius:999px;font-weight:700;margin-top:15px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:25px 0 70px}.card{background:var(--panel);padding:24px;border:1px solid #293654;border-radius:18px}.card p{color:var(--muted)}footer{padding:25px 0;color:var(--muted);border-top:1px solid #293654}@media(max-width:600px){.hero{padding-top:55px}header{align-items:flex-start}}
-</style></head><body><header><strong>NOVA / PORTFOLIO</strong><a href="mailto:hello@example.com">Contact ↗</a></header><main><section class="hero"><p class="tag">Designer · Developer · Creator</p><h1>Ideas into<br><span style="color:var(--accent)">experiences.</span></h1><p class="lead">I create clear, thoughtful digital experiences that help good ideas reach people. This starter portfolio is easy to personalize.</p><a class="button" href="#work">Explore selected work</a></section><section id="work"><p class="tag">01 / Selected work</p><h2>Things I've made</h2><div class="grid"><article class="card"><h3>Orbit Dashboard</h3><p>A clean analytics concept focused on readable data and simple navigation.</p><a href="#">View concept →</a></article><article class="card"><h3>Field Notes</h3><p>A minimal editorial layout for stories, photography, and ideas.</p><a href="#">View concept →</a></article><article class="card"><h3>Greenlight</h3><p>A friendly landing page concept for a sustainable product.</p><a href="#">View concept →</a></article></div></section><section class="card"><p class="tag">02 / Let's connect</p><h2>Have a good idea?</h2><p>Replace the sample projects, name, and email with your own details.</p><a href="mailto:hello@example.com">hello@example.com ↗</a></section></main><footer>© <span id="year"></span> Nova Portfolio · Built with HTML and CSS.</footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nova is a free, responsive personal portfolio template you can customize with your own story and work.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Alex Morgan — Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Alex Morgan home">N<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap" id="home">
+      <p class="eyebrow"><span class="status-dot"></span> Available for selected opportunities</p>
+      <p class="intro">Hello, I'm Alex Morgan.</p>
+      <h1>I turn ideas into <span>digital experiences.</span></h1>
+      <p class="hero-copy">I'm a designer and developer who enjoys making useful, thoughtful things for the web. This is where I share a little about myself and the work I love.</p>
+      <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a><a class="text-link" href="#about">A little about me</a></div>
+      <div class="hero-note"><span>BASED IN</span><strong>Your City, Country</strong><span>FOCUS</span><strong>Design · Development</strong></div>
+    </section>
+
+    <section class="section-wrap section-block" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / About</p><h2>A bit about <span>me.</span></h2></div>
+      <div class="about-grid"><p class="about-lead">I believe great work starts with curiosity, care, and a willingness to keep learning.</p><div class="about-detail"><p>Write a short introduction here. Talk about what you do, what you are learning, and the kind of problems you enjoy solving. Keep it natural and make it yours.</p><div class="skill-list"><span>UI / UX</span><span>HTML & CSS</span><span>JavaScript</span><span>Your skill</span></div></div></div>
+    </section>
+
+    <section class="section-wrap section-block" id="projects">
+      <div class="section-heading"><p class="eyebrow">02 / Selected work</p><h2>Things I've <span>made.</span></h2><p class="section-description">A few projects I'm proud of. Replace these examples with your own work.</p></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-art art-one"><span>01</span><b>PROJECT<br>ONE</b></div><div class="project-info"><div><h3>Project One</h3><p>A short description of the problem, your idea, and what you built.</p></div><a href="https://example.com" aria-label="View Project One">↗</a></div><p class="project-tags">Web design · HTML · CSS</p></article>
+        <article class="project-card"><div class="project-art art-two"><span>02</span><b>PROJECT<br>TWO</b></div><div class="project-info"><div><h3>Project Two</h3><p>Explain what makes this project interesting and what your role was.</p></div><a href="https://example.com" aria-label="View Project Two">↗</a></div><p class="project-tags">UI / UX · Prototype</p></article>
+        <article class="project-card"><div class="project-art art-three"><span>03</span><b>PROJECT<br>THREE</b></div><div class="project-info"><div><h3>Project Three</h3><p>Add a result, feature, or lesson that you want visitors to remember.</p></div><a href="https://example.com" aria-label="View Project Three">↗</a></div><p class="project-tags">JavaScript · Creative coding</p></article>
+      </div>
+    </section>
+
+    <section class="section-wrap contact-section" id="contact"><p class="eyebrow">03 / Contact</p><h2>Have something<br><span>in mind?</span></h2><p>I'm always happy to hear about interesting ideas and opportunities.</p><a class="button button-primary" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a><div class="social-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a></div></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#home">N<span>.</span></a><p>© <span id="year"></span> Alex Morgan. Made with care.</p><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
