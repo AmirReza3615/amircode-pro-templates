@@ -80,3 +80,13 @@ Released under the MIT License. See [LICENSE](LICENSE).
 ---
 
 **Made with care by AmirCode.**
+
+## Copper & Crumb — neighborhood café
+
+A warm, responsive café and bakery website with an interactive menu filter, mobile navigation, custom CSS food illustrations, and editable visit details. Built with plain HTML, CSS, and JavaScript.
+
+- **Preview/source:** [Open Copper & Crumb](copper-cafe/)
+- **Features and customization:** [Project README](copper-cafe/README.md)
+- **Best for:** cafés, bakeries, brunch spots, and small hospitality businesses.
+
+The menu, prices, address, hours, and contact details are sample content and should be replaced before publishing.
