@@ -75,9 +75,11 @@ This repository is relevant to: HTML website template, CSS website design, JavaS
 
 ## More free templates and tools
 
-### Nova Portfolio — personal portfolio
-A responsive personal portfolio starter with project cards and contact links.
+### Nova Portfolio — customizable personal portfolio
+A free, responsive starter website anyone can personalize with their own name, introduction, skills, projects, and contact links. Includes a mobile menu and a step-by-step customization guide. Built with plain HTML, CSS, and JavaScript.
 - **Preview/source:** [Open Nova Portfolio](nova-portfolio/)
+- **Setup guide:** [Nova Portfolio README](nova-portfolio/README.md)
+- **Best for:** students, developers, designers, freelancers, and creators building a first portfolio.
 
 ### TaskFlow — browser task manager
 A lightweight task list with completion filters and browser-local saving.
